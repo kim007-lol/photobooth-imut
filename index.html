@@ -80,9 +80,13 @@
       <div class="panel">
         <h2>Sihir Tangan 3D</h2>
         <div class="tabs" id="modes" role="tablist"></div>
-        <div data-mode="partikel"><fieldset><legend>Bentuk</legend><div class="chips" id="shapes"></div></fieldset><label>Tulis namamu<span class="inline"><input id="word" maxlength="10" placeholder="Contoh: Nana"><button id="wordGo">Jadikan partikel</button></span></label><fieldset><legend>Warna</legend><div class="chips" id="palettes"></div></fieldset></div>
+        <div data-mode="bingkai"><fieldset><legend>Isi bingkai</legend><div class="chips" id="isi"></div></fieldset></div>
+        <div data-mode="jendela" hidden><p>Titik yang kamu ketuk akan tetap di tempatnya walau tanganmu pergi. Bisa juga diklik langsung di layar.</p><fieldset><legend>Isi jendela</legend><div class="chips" id="isiJendela"></div></fieldset><button type="button" id="tutupJendela">Tutup semua jendela</button></div>
+        <div data-mode="kosmos" hidden><label>Tulisan untuk pose peace<span class="inline"><input id="kata" maxlength="12" placeholder="I LOVE U"><button id="kataGo">Pakai</button></span></label></div>
+        <div data-mode="partikel" hidden><fieldset><legend>Bentuk</legend><div class="chips" id="shapes"></div></fieldset><label>Tulis namamu<span class="inline"><input id="word" maxlength="10" placeholder="Contoh: Nana"><button id="wordGo">Jadikan partikel</button></span></label><fieldset><legend>Warna</legend><div class="chips" id="palettes"></div></fieldset></div>
         <div data-mode="mochi" hidden><fieldset><legend>Siapa temanmu?</legend><div class="chips" id="petsel"></div></fieldset></div>
         <div data-mode="jari" hidden><p>Setiap jari yang kamu angkat memunculkan teman permen. Angkat dua tangan untuk merangkai kalung manik di antaranya.</p></div>
+        <div class="chips"><button type="button" id="rangka" aria-pressed="false">Tampilkan kerangka tangan</button></div>
         <h3>Gerakan tangan</h3>
         <ul id="guide"></ul>
       </div>

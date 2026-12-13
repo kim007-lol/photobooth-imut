@@ -20,6 +20,17 @@ Banyak sumber tren photobooth adalah blog vendor, jadi dibaca sebagai petunjuk a
 
 Tiket Bioskop, Panel Komik, Saku Denim, Lantai Disko, Mega Mendung, Ular Tangga, Krom Y2K, dan Bilik Hitam Putih adalah kurasi sendiri. Semua digambar dari nol; tidak ada gambar orang lain yang disalin.
 
+## Efek jari yang viral
+| Contoh | Yang terlihat | Jadi apa di sini |
+|---|---|---|
+| [dealonai](https://www.instagram.com/reel/DbnDTzlh5p_/) | Jempol dan telunjuk dua tangan jadi bingkai; isinya video AI dari layanan Decart | Bingkai Jari, filter Kartun (filter gambar, bukan AI generatif) |
+| [HandFrame FX](https://www.instagram.com/reel/DOQDrS_CkDJ/) | Bingkai jari berisi filter termal | Filter Termal, ganti filter dengan cubitan |
+| [estrellaxlo](https://www.instagram.com/reel/DduaGxGTrg_/) (gambar mini dan caption; videonya tertutup halaman masuk) | Filter ASCII, termal, bitmap; telapak terbuka jadi tabung segi lima; jentikan menghilangkan filter | Tabung filter, ASCII, Bitmap, jentikan jari |
+| [chrisoh.zip](https://www.instagram.com/reel/DgRU2J6qIK_/) | Kerangka tangan, kotak, dan nama gestur | Tampilkan kerangka tangan |
+| [mhd_maulanaardhani](https://www.instagram.com/reel/DgtbGL8zfqM/) | Partikel: bintang menyebar, tulisan "I LOVE U" | Kosmos |
+
+Contoh aslinya banyak yang memakai Python. Di sini semuanya ditulis ulang dalam JavaScript dan shader WebGL.
+
 ## Yang tidak ditemukan
 - Data independen tentang frame mana yang paling populer. Motif pita, gingham, hewan, dan jajanan adalah pilihan kurasi, bukan peringkat tren.
 - Liputan yang membuktikan seberapa viral efek partikel tangan di TikTok/Instagram. Yang terlihat jelas adalah banyaknya proyek serupa di GitHub.

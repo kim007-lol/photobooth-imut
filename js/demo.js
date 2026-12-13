@@ -8,6 +8,8 @@ export class DemoCam {
   hands(t) {
     const tc = POSES[this.pose] || POSES.buka; this.curls = this.curls.map((v, i) => Math.abs(tc[i] - v) < .03 ? tc[i] : v + (tc[i] - v) * .35); const bob = Math.sin(t / 600) * .006;
     if (this.pose === 'hatibesar') return [fakeHand({ x: this.x - .16, y: this.y + .16, size: .165, heart: true, flip: true }), fakeHand({ x: this.x + .16, y: this.y + .16, size: .165, heart: true })];
+    if (this.pose === 'tabung') { const w = .26 + Math.abs(this.x - .667) * .4, y = this.y * .5 + .28, k = Math.sin(t / 800) * .12; return [-1, 1].map(s => fakeHand({ x: .667 + s * (w + .26), y: y + s * bob * 2, size: .23, flip: s > 0, roll: -s * (1.3 + k) })); }
+    if (this.pose === 'bingkai') { const w = .2 + Math.abs(this.x - .667) * .62, y = this.y * .5 + .42, k = Math.sin(t / 900) * .05; return [-1, 1].map(s => fakeHand({ x: .667 + s * (w + .1), y: y + s * bob * 2, size: .25, curls: [0, 0, 1, 1, 1], flip: s < 0, roll: -s * (.12 + k) })); }
     const cur = this.curls.map((v, i) => [0, .5, .62, 1].includes(v) ? v : tc[i] === .5 || tc[i] === .62 ? 0 : v), H = [fakeHand({ x: this.x, y: this.y + .2 + bob, size: .165, curls: cur, roll: (this.x - .667) * .5 })];
     if (this.two) H.push(fakeHand({ x: 4 / 3 - this.x, y: this.y + .2 - bob, size: .165, curls: cur, flip: true, roll: (.667 - this.x) * .5 })); return H;
   }
